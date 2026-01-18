@@ -1,0 +1,7 @@
+recruiting_msg = 'Начинаем набор в игру Шпион!\nВ игре: '
+new_game_first_msg = 'Для начала создайте игру командой /new'
+entered_the_game_msg = 'Вы вступили в игру!'
+game_already_started_msg = 'Игра уже началась'
+recruiting_already_started_msg = 'Набор уже начался'
+not_enough_players_msg = 'Необходимо мин. 3 игрока, чтобы начать игру'
+game_over_msg = 'Игра окончена!'

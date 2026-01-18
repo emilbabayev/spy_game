@@ -1,0 +1,15 @@
+.idea/
+*.iws
+*.iml
+*.ipr
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+venv/
+.venv/
+env/
+
+.env
